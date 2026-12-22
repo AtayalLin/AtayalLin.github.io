@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>作品集已搬家｜林家齊</title>
+  <!-- 告訴搜尋引擎正式網址在新作品集，避免舊網址被當成重複內容 -->
+  <link rel="canonical" href="https://atayallin.github.io/portfolio/">
+  <!-- 沒有 JavaScript 時的備援：0 秒後轉到新作品集首頁 -->
+  <meta http-equiv="refresh" content="0; url=https://atayallin.github.io/portfolio/">
+  <meta name="robots" content="noindex">
+  <script>
+    // 轉址主邏輯：把舊路徑 /AtayaHtml/... 對應到 /portfolio/...，保留子頁面、查詢字串與錨點
+    (function () {
+      var base = 'https://atayallin.github.io';
+      var path = location.pathname;
+      var m = path.match(/^\/AtayaHtml(\/.*)?$/i);   // 只處理舊專案路徑，大小寫都接受
+      var target = m ? '/portfolio' + (m[1] || '/') : '/portfolio/';
+      location.replace(base + target + location.search + location.hash); // replace：不在上一頁留下舊網址
+    })();
+  </script>
+</head>
+<body>
+  <!-- 自動轉址失敗時，讓訪客手動點擊 -->
+  <p>作品集已搬到新網址：<a href="https://atayallin.github.io/portfolio/">https://atayallin.github.io/portfolio/</a></p>
+</body>
+</html>
