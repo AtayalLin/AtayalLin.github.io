@@ -1,0 +1,5 @@
+# 網域根目錄的 robots.txt：允許搜尋引擎收錄，並指出作品集的網站地圖
+User-agent: *
+Allow: /
+
+Sitemap: https://atayallin.github.io/portfolio/sitemap.xml
